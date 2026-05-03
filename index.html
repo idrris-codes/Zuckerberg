@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mark Zuckerberg — Meta Universe</title>
+  <meta name="description" content="Cinematic Meta Universe concept portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+  <canvas id="space"></canvas>
+
+  <div class="fx">
+    <div class="aurora a1"></div>
+    <div class="aurora a2"></div>
+    <div class="aurora a3"></div>
+    <div class="grid"></div>
+    <div class="noise"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <section class="gate" id="gate">
+    <div class="gate-orbit go1"></div>
+    <div class="gate-orbit go2"></div>
+    <div class="gate-orbit go3"></div>
+    <div class="gate-card">
+      <span>Meta Universe Concept</span>
+      <h1>Enter the universe</h1>
+      <p>Choose language before opening the cinematic product universe.</p>
+      <div class="langs">
+        <button data-lang="ru">Русский</button>
+        <button data-lang="en">English</button>
+        <button data-lang="tj">Тоҷикӣ</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro" id="intro">
+    <div class="intro-ring"></div>
+    <div class="intro-line"></div>
+    <h2>CONNECTING THE WORLD</h2>
+    <p>Mark Zuckerberg • Meta • AI • Reality Labs</p>
+  </section>
+
+  <button class="lang" id="langBtn">🌐</button>
+
+  <aside class="rail">
+    <a href="#hero" class="rail-logo">MZ</a>
+    <nav>
+      <a href="#vision" data-i18n="nav.vision">Видение</a>
+      <a href="#ecosystem" data-i18n="nav.ecosystem">Экосистема</a>
+      <a href="#timeline" data-i18n="nav.timeline">История</a>
+      <a href="#links" data-i18n="nav.links">Ссылки</a>
+    </nav>
+  </aside>
+
+  <main class="site" id="site">
+    <section class="hero" id="hero">
+      <div class="copy reveal">
+        <span class="kicker" data-i18n="hero.kicker">Founder of Facebook • CEO of Meta</span>
+        <h1 data-i18n="hero.title">Mark Zuckerberg Product Universe</h1>
+        <p data-i18n="hero.text">Не обычное портфолио, а цифровая карта проектов: Facebook, Instagram, WhatsApp, Threads, Quest, AI, Llama и устройства будущего.</p>
+
+        <div class="signals">
+          <div><b>2004</b><small data-i18n="hero.s1">Facebook старт</small></div>
+          <div><b>Meta</b><small data-i18n="hero.s2">Экосистема</small></div>
+          <div><b>AI/XR</b><small data-i18n="hero.s3">Будущее</small></div>
+        </div>
+
+        <div class="actions">
+          <a href="#ecosystem" class="btn primary" data-i18n="hero.cta">Открыть экосистему</a>
+          <a href="#timeline" class="btn secondary" data-i18n="hero.story">Смотреть историю</a>
+        </div>
+      </div>
+
+      <div class="system reveal d1">
+        <div class="core"><strong>Meta</strong><small>Universe</small></div>
+        <div class="orbit o1"></div>
+        <div class="orbit o2"></div>
+        <div class="orbit o3"></div>
+        <div class="planet p1"><b>f</b><span>Facebook</span></div>
+        <div class="planet p2"><b>IG</b><span>Instagram</span></div>
+        <div class="planet p3"><b>WA</b><span>WhatsApp</span></div>
+        <div class="planet p4"><b>AI</b><span>Llama</span></div>
+        <div class="planet p5"><b>VR</b><span>Quest</span></div>
+        <div class="planet p6"><b>RB</b><span>Glasses</span></div>
+        <i class="dot da"></i><i class="dot db"></i><i class="dot dc"></i>
+      </div>
+    </section>
+
+    <section class="section vision" id="vision">
+      <div class="section-title reveal">
+        <span data-i18n="vision.k">Видение</span>
+        <h2 data-i18n="vision.t">Не один продукт, а система цифрового общения</h2>
+      </div>
+
+      <div class="vision-layout">
+        <article class="big-panel reveal">
+          <em>META://CONNECTION_LAYER</em>
+          <h3 data-i18n="vision.h">От social network к AI + XR компании</h3>
+          <p data-i18n="vision.p">Meta объединяет социальные платформы, приватные сообщения, искусственный интеллект, VR/AR и wearable-устройства. Этот сайт показывает путь как большой технологический universe.</p>
+        </article>
+        <div class="mini-panels">
+          <article class="mini reveal d1"><b>01</b><span data-i18n="vision.m1">Люди и сообщества</span></article>
+          <article class="mini reveal d2"><b>02</b><span data-i18n="vision.m2">Авторы и бренды</span></article>
+          <article class="mini reveal d3"><b>03</b><span data-i18n="vision.m3">AI, VR и устройства</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ecosystem">
+      <div class="section-title reveal">
+        <span data-i18n="eco.k">Экосистема</span>
+        <h2 data-i18n="eco.t">Проекты как отдельные миры</h2>
+        <p data-i18n="eco.p">Каждый продукт показан как технологическая станция внутри Meta Universe.</p>
+      </div>
+      <div class="worlds" id="worlds"></div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="section-title reveal">
+        <span data-i18n="time.k">История</span>
+        <h2 data-i18n="time.t">Ключевые повороты</h2>
+        <p data-i18n="time.p">От университетского проекта до Meta, AI и устройств смешанной реальности.</p>
+      </div>
+      <div class="road" id="road"></div>
+    </section>
+
+    <section class="section links" id="links">
+      <article class="terminal reveal">
+        <div class="term-dots"><span></span><span></span><span></span></div>
+        <h2 data-i18n="links.t">Official public links</h2>
+        <p data-i18n="links.p">Это concept/fan-made сайт для практики дизайна. Он не является официальным сайтом Марка Цукерберга или Meta.</p>
+        <div class="term-links">
+          <a href="https://www.facebook.com/zuck/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/zuck/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.meta.com/" target="_blank" rel="noopener">Meta</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>© 2026 Meta Universe Concept</p>
+      <p data-i18n="footer">Educational concept. Not affiliated with Meta.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
